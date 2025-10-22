@@ -1,0 +1,42 @@
+[
+{
+  "directory": "/home/aukun/project/ad7606-gather/build",
+  "command": "/usr/bin/c++  -I/home/aukun/project/ad7606-gather/src -I/home/aukun/project/ad7606-gather/src/easylog -I/home/aukun/project/ad7606-gather/src/network -I/home/aukun/project/ad7606-gather/src/common -I/home/aukun/project/ad7606-gather/src/base64 -I/home/aukun/project/ad7606-gather/src/globaldefine -g -std=gnu++11 -o CMakeFiles/adc_system.dir/src/main.cpp.o -c /home/aukun/project/ad7606-gather/src/main.cpp",
+  "file": "/home/aukun/project/ad7606-gather/src/main.cpp"
+},
+{
+  "directory": "/home/aukun/project/ad7606-gather/build",
+  "command": "/usr/bin/c++  -I/home/aukun/project/ad7606-gather/src -I/home/aukun/project/ad7606-gather/src/easylog -I/home/aukun/project/ad7606-gather/src/network -I/home/aukun/project/ad7606-gather/src/common -I/home/aukun/project/ad7606-gather/src/base64 -I/home/aukun/project/ad7606-gather/src/globaldefine -g -std=gnu++11 -o CMakeFiles/adc_system.dir/src/AD7606App.cpp.o -c /home/aukun/project/ad7606-gather/src/AD7606App.cpp",
+  "file": "/home/aukun/project/ad7606-gather/src/AD7606App.cpp"
+},
+{
+  "directory": "/home/aukun/project/ad7606-gather/build",
+  "command": "/usr/bin/c++  -I/home/aukun/project/ad7606-gather/src -I/home/aukun/project/ad7606-gather/src/easylog -I/home/aukun/project/ad7606-gather/src/network -I/home/aukun/project/ad7606-gather/src/common -I/home/aukun/project/ad7606-gather/src/base64 -I/home/aukun/project/ad7606-gather/src/globaldefine -g -std=gnu++11 -o CMakeFiles/adc_system.dir/src/easylog/easylogging++.cc.o -c /home/aukun/project/ad7606-gather/src/easylog/easylogging++.cc",
+  "file": "/home/aukun/project/ad7606-gather/src/easylog/easylogging++.cc"
+},
+{
+  "directory": "/home/aukun/project/ad7606-gather/build",
+  "command": "/usr/bin/c++  -I/home/aukun/project/ad7606-gather/src -I/home/aukun/project/ad7606-gather/src/easylog -I/home/aukun/project/ad7606-gather/src/network -I/home/aukun/project/ad7606-gather/src/common -I/home/aukun/project/ad7606-gather/src/base64 -I/home/aukun/project/ad7606-gather/src/globaldefine -g -std=gnu++11 -o CMakeFiles/adc_system.dir/src/base64/base64.cpp.o -c /home/aukun/project/ad7606-gather/src/base64/base64.cpp",
+  "file": "/home/aukun/project/ad7606-gather/src/base64/base64.cpp"
+},
+{
+  "directory": "/home/aukun/project/ad7606-gather/build",
+  "command": "/usr/bin/c++  -I/home/aukun/project/ad7606-gather/src -I/home/aukun/project/ad7606-gather/src/easylog -I/home/aukun/project/ad7606-gather/src/network -I/home/aukun/project/ad7606-gather/src/common -I/home/aukun/project/ad7606-gather/src/base64 -I/home/aukun/project/ad7606-gather/src/globaldefine -g -std=gnu++11 -o CMakeFiles/adc_system.dir/src/network/network_helper_service.cpp.o -c /home/aukun/project/ad7606-gather/src/network/network_helper_service.cpp",
+  "file": "/home/aukun/project/ad7606-gather/src/network/network_helper_service.cpp"
+},
+{
+  "directory": "/home/aukun/project/ad7606-gather/build",
+  "command": "/usr/bin/c++  -I/home/aukun/project/ad7606-gather/src -I/home/aukun/project/ad7606-gather/src/easylog -I/home/aukun/project/ad7606-gather/src/network -I/home/aukun/project/ad7606-gather/src/common -I/home/aukun/project/ad7606-gather/src/base64 -I/home/aukun/project/ad7606-gather/src/globaldefine -g -std=gnu++11 -o CMakeFiles/adc_system.dir/src/network/tcp_server.cpp.o -c /home/aukun/project/ad7606-gather/src/network/tcp_server.cpp",
+  "file": "/home/aukun/project/ad7606-gather/src/network/tcp_server.cpp"
+},
+{
+  "directory": "/home/aukun/project/ad7606-gather/build",
+  "command": "/usr/bin/c++  -I/home/aukun/project/ad7606-gather/src -I/home/aukun/project/ad7606-gather/src/easylog -I/home/aukun/project/ad7606-gather/src/network -I/home/aukun/project/ad7606-gather/src/common -I/home/aukun/project/ad7606-gather/src/base64 -I/home/aukun/project/ad7606-gather/src/globaldefine -g -std=gnu++11 -o CMakeFiles/adc_system.dir/src/protocol/receive.cpp.o -c /home/aukun/project/ad7606-gather/src/protocol/receive.cpp",
+  "file": "/home/aukun/project/ad7606-gather/src/protocol/receive.cpp"
+},
+{
+  "directory": "/home/aukun/project/ad7606-gather/build",
+  "command": "/usr/bin/c++  -I/home/aukun/project/ad7606-gather/src -I/home/aukun/project/ad7606-gather/src/easylog -I/home/aukun/project/ad7606-gather/src/network -I/home/aukun/project/ad7606-gather/src/common -I/home/aukun/project/ad7606-gather/src/base64 -I/home/aukun/project/ad7606-gather/src/globaldefine -g -std=gnu++11 -o CMakeFiles/adc_system.dir/src/protocol/Encoder.cpp.o -c /home/aukun/project/ad7606-gather/src/protocol/Encoder.cpp",
+  "file": "/home/aukun/project/ad7606-gather/src/protocol/Encoder.cpp"
+}
+]

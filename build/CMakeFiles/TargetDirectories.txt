@@ -1,0 +1,3 @@
+/home/aukun/project/ad7606-gather/build/CMakeFiles/adc_system.dir
+/home/aukun/project/ad7606-gather/build/CMakeFiles/edit_cache.dir
+/home/aukun/project/ad7606-gather/build/CMakeFiles/rebuild_cache.dir
